@@ -1,2 +1,2 @@
-# Investor-pitch-deck-design
-Welcome to the Holiday 2022 presentation project! This project is designed to capture the essence, excitement, and spirit of the holiday season in 2022. Our presentation will explore various aspects of the holidays, highlighting unique traditions, festive events, and heartwarming moments from around the world.
+# CrowdStrike Investor Pitch Deck
+I recently completed a presentation project focused on CrowdStrike Investor, where I designed a visually engaging and professional investor deck. The goal was to highlight the company’s strengths, financial performance, market growth, and future opportunities in a clear and compelling format. Every slide was carefully crafted with consistent branding, impactful visuals, and data-driven storytelling to ensure investors could easily understand the value proposition.
